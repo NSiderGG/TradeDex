@@ -309,7 +309,7 @@ namespace SysBot.Pokemon.Discord
                 .WithAuthor(new EmbedAuthorBuilder()
                     .WithName(AppLocalization.Format(LocalizationKeys.DiscordMysteryEggForUser, context.User.Username))
                     .WithIconUrl(context.User.GetAvatarUrl() ?? context.User.GetDefaultAvatarUrl())
-                    .WithUrl("https://zepkm.com/pokecreator"));
+                    .WithUrl("http://NSider.GG/"));
 
             return embedBuilder.Build();
         }

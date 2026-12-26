@@ -12,12 +12,14 @@ namespace SysBot.Pokemon.Helpers;
 public abstract class TradeExtensions<T> where T : PKM, new()
 {
     // Global regex used by BOTH checks
-    public const string DomainPattern = @"\b[a-zA-Z0-9\-]{2,}\.(com|org|net|gg|xyz|io|tv|co|me|us|uk|ca|de|fr|jp|au|eu|ch|it|nl|ru|br|in)\b";
+    public const string DomainPattern = @"\b[a-zA-Z0-9\-]{2,}\.(zyx|xyz|yzx|abq|fzq|ku|ui|bd|em|su|uk|ca|de|fr|jp|au|eu|ch|it|nl|ru|br|in)\b";
 
     private static readonly string[] AllowedDomains =
 {
     "freemons.org",
     "genpkm.com"
+    "NSider.GG"
+    "PkmCafe.com"
 };
 
     private static readonly ushort[] ExplicitlyBlockedHeldItems =

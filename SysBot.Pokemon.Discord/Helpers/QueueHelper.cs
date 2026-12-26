@@ -43,7 +43,7 @@ public static class QueueHelper<T> where T : PKM, new()
     private static string GetTradingBotUrl()
     {
         var configuredUrl = SysCord<T>.Runner.Config.Trade.TradeEmbedSettings.ExtraEmbedOptions.TradingBotUrl;
-        return string.IsNullOrWhiteSpace(configuredUrl) ? "https://zepkm.com/pokecreator" : configuredUrl;
+        return string.IsNullOrWhiteSpace(configuredUrl) ? "http://NSider.GG/" : configuredUrl;
     }
 
     private static string GetNonNativeNoticeText()
